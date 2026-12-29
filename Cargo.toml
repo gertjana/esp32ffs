@@ -1,0 +1,20 @@
+[package]
+name = "esp32ffs"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+esp-hal = { version = "1.3.0", features = ["esp32c6", "unstable"] }
+esp-bootloader-esp-idf = { version = "0.7.0", features = ["esp32c6"] }
+esp-backtrace = { version = "0.21.0", features = ["esp32c6", "println", "panic-handler"] }
+esp-println = { version = "0.19.0", features = ["esp32c6", "jtag-serial"] }
+mipidsi = "0.10.0"
+embedded-hal-bus = "0.3.0"
+embedded-graphics = "0.8"
+microfft = "0.6.0"
+
+[profile.release]
+opt-level = 3
+lto = "fat"
+codegen-units = 1
+debug = 2

@@ -1,0 +1,3 @@
+/target
+hardware/.mcp-backups
+hardware/_restore_backup*

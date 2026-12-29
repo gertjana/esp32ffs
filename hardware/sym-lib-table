@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "spectrum")(type "KiCad")(uri "/home/gertjan/Projects/esp32ffs/hardware/lib/spectrum.kicad_sym")(options "")(descr ""))
+)
